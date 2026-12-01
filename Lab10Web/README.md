@@ -98,6 +98,3 @@ Lab10Web/
 | Link navigasi salah jika nama folder berbeda | Helper `url()` dan `asset()` berbasis `base_path()` |
 | Nilai form hilang saat validasi gagal | `Form::setValues()` dan `Form::setErrors()` |
 | Class not found / Cannot redeclare class | Gunakan `require_once` dengan `__DIR__` |
-
-## Catatan
-Latihan Pengayaan (class Produk, form artikel lanjutan, modul kategori) belum dikerjakan pada versi ini.
