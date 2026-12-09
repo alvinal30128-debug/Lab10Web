@@ -126,14 +126,6 @@ Hasil dan screenshot tiap skenario ada di `laporan/Laporan_Praktikum_11.docx`.
 - Whitelist route; otorisasi (login dan role) diperiksa di server, bukan hanya dengan menyembunyikan menu.
 - Role tidak dapat dipilih pada registrasi publik.
 
-## Git: Branch Praktikum 11
-```
-git checkout -b praktikum-11
-git add .
-git commit -m "Praktikum 11: autentikasi dan manajemen sesi"
-git push -u origin praktikum-11
-```
-
 ## Kendala dan Solusi
 | Kendala | Solusi |
 |---|---|
@@ -142,7 +134,3 @@ git push -u origin praktikum-11
 | Pesan "berhasil logout" hilang karena session baru memakai ID lama | `session_id(session_create_id())` sebelum `session_start()` pada logout |
 | URL redirect `/Lab10Web/...` pada contoh modul tidak cocok dengan nama folder | Memakai helper `url()` berbasis `base_path()` |
 | Redirect gagal karena template sudah mengirim output | `ob_start()` di `index.php` dan pemeriksaan akses sebelum template dimuat |
-
-## Catatan Keterbatasan
-- Logout dilakukan lewat route GET sesuai modul; untuk produksi sebaiknya POST + CSRF.
-- `.htaccess` belum diuji pada Apache (pengujian memakai PHP built-in server dengan `dev-router.php`).
