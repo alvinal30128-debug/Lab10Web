@@ -1,5 +1,4 @@
 -- Database Praktikum 10 & 11 (PHP OOP, Framework Modular, Autentikasi)
--- Untuk database Praktikum 10 yang sudah ada, gunakan migrasi_praktikum11.sql
 CREATE DATABASE IF NOT EXISTS latihan_oop CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
 USE latihan_oop;
 
